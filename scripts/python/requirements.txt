@@ -28,7 +28,7 @@ lxml==5.1.0
 colorama==0.4.6
 
 # Optional: progress bars for long-running API pagination
-tqdm==4.66.1
+tqdm==4.70.2
 
 # Optional: IP address validation and manipulation
 ipaddress==1.0.23
