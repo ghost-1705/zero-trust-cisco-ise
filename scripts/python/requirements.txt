@@ -4,7 +4,7 @@
 # Tested with Python 3.10+
 
 # HTTP client for Cisco ISE ERS REST API
-requests==2.31.0
+requests==2.34.2
 
 # SSH-based network device automation (Cisco IOS, NX-OS, etc.)
 netmiko==4.3.0
